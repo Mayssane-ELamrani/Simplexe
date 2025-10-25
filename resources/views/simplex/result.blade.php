@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Résultat - OSAPLEX</title>
+    <title>Résultat </title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
@@ -70,6 +70,18 @@
         h4 {
             color: #3a506b; /* bleu-gris foncé pour valeur optimale */
         }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background: rgba(13, 107, 107, 0.7);
+            color: #fff;
+            border-radius: 10px;
+            font-weight: 500;
+        }
     </style>
 </head>
 <body>
@@ -111,6 +123,11 @@
             </div>
         </div>
     @endif
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    Créé par le groupe : Missan El Amrani-- Aya Bihi-- Hiba Chafir-- Aya Er-Rouidi
 </div>
 
 </body>

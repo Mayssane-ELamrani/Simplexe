@@ -66,6 +66,17 @@
         label { font-weight: 500; }
         .objective-title { color: #fd7e14; font-weight: bold; }
         .constraints-title { color: #6c757d; font-weight: bold; }
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background: rgba(13, 107, 107, 0.7);
+            color: #fff;
+            border-radius: 10px;
+            font-weight: 500;
+        }
     </style>
 </head>
 <body>
@@ -107,20 +118,19 @@
         </form>
     </div>
 
-   <!-- Étape 2 -->
-<div id="step2" class="step-card hidden">
-    <h3 class="mb-3">Étape 2 : Entrer les coefficients</h3>
-    <form id="simplex-form" method="POST" action="{{ route('solve.simplex') }}">
-        @csrf
-        <input type="hidden" name="optimization-type" id="hidden-optimization-type">
-        <div id="form-coefficients"></div>
-        <div class="d-flex justify-content-between mt-4">
-            <button type="button" class="btn btn-outline-secondary" onclick="prevStep()">← Retour</button>
-            <button type="button" class="btn btn-success" onclick="showSummary()">Continuer →</button>
-        </div>
-    </form>
-</div>
-
+    <!-- Étape 2 -->
+    <div id="step2" class="step-card hidden">
+        <h3 class="mb-3">Étape 2 : Entrer les coefficients</h3>
+        <form id="simplex-form" method="POST" action="{{ route('solve.simplex') }}">
+            @csrf
+            <input type="hidden" name="optimization-type" id="hidden-optimization-type">
+            <div id="form-coefficients"></div>
+            <div class="d-flex justify-content-between mt-4">
+                <button type="button" class="btn btn-outline-secondary" onclick="prevStep()">← Retour</button>
+                <button type="button" class="btn btn-success" onclick="showSummary()">Continuer →</button>
+            </div>
+        </form>
+    </div>
 
     <!-- Étape 3 -->
     <div id="step3" class="step-card hidden">
@@ -129,9 +139,13 @@
         <div class="d-flex justify-content-between">
             <button type="button" class="btn btn-outline-secondary" onclick="backToEdit()">← Modifier</button>
             <button type="submit" form="simplex-form" class="btn btn-success">💡 Lancer le calcul</button>
-
         </div>
     </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    Créé par le groupe : Missan El Amrani -- Aya Bihi -- Hiba Chafir -- Aya Er-Rouidi
 </div>
 
 <script>
